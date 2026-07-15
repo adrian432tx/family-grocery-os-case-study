@@ -1,0 +1,14 @@
+.env
+.env.*
+node_modules/
+dist/
+build/
+ios/
+android/
+*.p8
+*.key
+*.mobileprovision
+*.cer
+*.xcarchive
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
